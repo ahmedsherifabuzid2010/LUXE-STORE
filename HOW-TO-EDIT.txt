@@ -1,0 +1,10 @@
+طريقة تعديل الموقع:
+
+1) فك ضغط ملف ZIP أولاً (Extract All). لا تفتح الملفات من داخل ZIP مباشرة.
+2) افتح VS Code.
+3) اختر File ثم Open Folder.
+4) اختر مجلد LUXE-Store الذي تم فك ضغطه.
+5) من القائمة اليسرى افتح index.html أو style.css أو script.js.
+6) اضغط Ctrl+S للحفظ.
+
+لو ظهر الملف Read-only: اضغط بزر الفأرة الأيمن على الملف > Properties، وأزل علامة Read-only ثم Apply.
